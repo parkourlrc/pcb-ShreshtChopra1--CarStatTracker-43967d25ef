@@ -1,0 +1,20 @@
+# KiCad backups and autosaves
+*-backups/
+*.kicad_prl
+_autosave-*
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.bak
+fp-info-cache
+
+# KiCad generated output
+gerbers/
+*.gbr
+*.drl
+*-cache.lib
+*.net
+
+# Editor / OS
+.history/
+.DS_Store
+.vscode/
